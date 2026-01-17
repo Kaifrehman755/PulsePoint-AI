@@ -1,0 +1,5 @@
+.env
+__pycache__/
+temp_video.mp4
+temp_audio.mp3
+viral_short.mp4

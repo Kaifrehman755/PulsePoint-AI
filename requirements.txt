@@ -1,0 +1,6 @@
+streamlit
+openai
+moviepy==1.0.3
+yt-dlp
+python-dotenv
+imageio[ffmpeg]
